@@ -1,0 +1,6 @@
+{
+  "name": "Block5H",
+  "description": "Download the complete Block5H Android project ZIP and build the debug APK via GitHub Actions without Android Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
