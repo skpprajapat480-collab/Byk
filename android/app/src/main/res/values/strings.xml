@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Block5H</string>
+    <string name="notif_channel_active_name">Block5H Active Shield</string>
+    <string name="notif_channel_active_desc">Shows the live 5-hour lock countdown while blocking is active.</string>
+    <string name="notif_channel_alert_name">Block5H Alerts</string>
+    <string name="notif_channel_alert_desc">Alerts when VPN protection stops during an active lock or when 5 hours end.</string>
+    <string name="notif_active_title">Block5H Shield Active</string>
+    <string name="device_admin_label">Block5H Uninstall Protection</string>
+    <string name="device_admin_description">Optional protection to make uninstalling Block5H harder while a 5-hour lock is active.</string>
+</resources>

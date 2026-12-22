@@ -1,0 +1,4 @@
+-keep class com.block5h.app.vpn.BlockVpnService { *; }
+-keep class com.block5h.app.receiver.BootReceiver { *; }
+-keep class com.block5h.app.admin.BlockDeviceAdminReceiver { *; }
+-keep class com.block5h.app.work.WatchdogWorker { *; }
